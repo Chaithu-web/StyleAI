@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>✨ Styling AI</h2>
+</nav>
+
+<section class="result">
+
+    <div class="skin-card">
+        <div class="color-circle"
+             style="background: rgb({{r}},{{g}},{{b}});">
+        </div>
+
+        <div>
+            <h3>{{tone}} Skin Tone</h3>
+            <p>RGB: {{r}}, {{g}}, {{b}}</p>
+        </div>
+    </div>
+
+    <div class="recommend-card">
+        <h2>Recommendations</h2>
+
+        {% set lines = recommendation.split('\n') %}
+
+        {% for line in lines %}
+            {% if ":" in line %}
+                <h3 class="rec-heading">{{ line }}</h3>
+            {% elif line.strip() != "" %}
+                <p class="rec-text">{{ line }}</p>
+            {% endif %}
+        {% endfor %}
+    </div>
+
+    <div style="text-align:center; margin-top: 30px;">
+    <a href="/shopping" class="btn-primary">
+        Shop Now →
+    </a>
+</div>
+
+</section>
+
+</body>
+</html>

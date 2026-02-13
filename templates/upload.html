@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">✨ Styling AI</div>
+</nav>
+
+<section class="upload-section">
+
+    <div class="upload-card">
+
+        <h2>Upload Your Photo</h2>
+
+        <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+            <div class="gender-box">
+                <label>
+                    <input type="radio" name="gender" value="Male" required>
+                    <span>Male</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    <span>Female</span>
+                </label>
+            </div>
+
+            <div class="file-box">
+                <input type="file" name="photo" required>
+            </div>
+
+            <button type="submit" class="btn-primary">
+                Analyze →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
